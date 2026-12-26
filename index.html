@@ -3,91 +3,78 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Chengyan Lin · Nanjing University</title>
-<meta name="description" content="Chengyan Lin, undergraduate at Kuang Yaming Honors School, Nanjing University. Research interests in mechanistic interpretability, machine learning theory and cognition.">
+<title>Chengyan Lin 林承彦 | Nanjing University</title>
+<meta name="description" content="Chengyan Lin (林承彦), undergraduate at Kuang Yaming Honors School, Nanjing University. Mechanistic interpretability and metacognition.">
 <meta name="color-scheme" content="light dark">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23ac3f26'/%3E%3Ctext x='9' y='49' font-family='Georgia,serif' font-size='49' fill='white' font-style='italic'%3ECL%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23224159'/%3E%3Ctext x='32' y='47' text-anchor='middle' font-family='serif' font-size='42' fill='white'%3E%E6%9E%97%3C/text%3E%3C/svg%3E">
 <style>
-:root{--bg:#fbfaf7;--ink:#20211f;--copy:#393c39;--quiet:#62625b;--rule:#d7d7cd;--accent:#aa3b22;--art:#bd4624;--soft:#eeeae4;--serif:Georgia,"Times New Roman","Songti SC",SimSun,serif;--sans:"Helvetica Neue",Arial,"PingFang SC","Microsoft YaHei",sans-serif;color-scheme:light}
-:root.dark{--bg:#191c1d;--ink:#f6f1e7;--copy:#deddd6;--quiet:#b9b8b1;--rule:#3f4545;--accent:#ff9673;--art:#fd916f;--soft:#2d3030;color-scheme:dark}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:1.2rem}
-body{margin:0;background:var(--bg);font:1rem/1.6 var(--sans);color:var(--ink);-webkit-font-smoothing:antialiased}
-::selection{background:#f3c2ae;color:#221d1a}
-a,button{color:inherit;transition:color .16s,background .16s}
-a{text-decoration:none}
-a:hover,button:hover{color:var(--accent)}
-button{font:inherit;cursor:pointer;background:none;border:0;padding:0}
-:focus-visible{outline:2px solid var(--accent);outline-offset:5px}
-svg{width:1.15em;height:1.15em;fill:none;stroke:currentColor;stroke-width:1.65;stroke-linejoin:round;stroke-linecap:round;flex:none}
-.wrap{max-width:1160px;width:86%;margin:auto}
-header,nav,.tools,.contacts,footer,.contact,.entry,.artctl{display:flex;align-items:center}
-header,footer,.entry{justify-content:space-between}
-header{min-height:92px;border-bottom:1px solid var(--rule)}
-.mark{font:italic 2.2rem/1 var(--serif);letter-spacing:-.11em;padding-right:6px}
-.mark:after{content:".";color:var(--accent);margin-left:.045em}
-nav,.tools,.contact{font-size:.94rem;font-weight:500}
-nav{gap:clamp(1.2rem,3vw,2.65rem)}
-nav a{position:relative;padding:.55rem 0}
-nav a:after{content:"";position:absolute;bottom:5px;left:0;right:100%;height:1px;background:var(--accent);transition:right .2s}
-nav a:hover:after{right:0}
-.tools{gap:.95rem}
-.tools:before{content:"";width:1px;height:1.15rem;background:var(--rule);margin-right:.35rem}
-.tools button,.artctl{min-height:40px;min-width:35px;display:grid;place-items:center}
-.tools svg{width:20px;height:20px}
-.sun,.dark .moon,html[lang=en] [lang=zh],html[lang=zh] [lang=en]{display:none}
-.dark .sun{display:inline}
-.hero{display:grid;grid-template-columns:55% 45%;align-items:center;padding:clamp(3.8rem,6.5vw,6.3rem) 0;position:relative}
-.intro{z-index:1}
-.kicker{font:500 .89rem/1.6 var(--sans);letter-spacing:.11em;text-transform:uppercase;color:var(--accent);display:flex;align-items:center;gap:.8rem}
-.kicker:before{content:"";width:33px;height:1px;background:currentColor}
-h1,h2,h3,p,figure{margin:0}
-h1,h2,h3{font:400 1em/1.15 var(--serif)}
-h1{font-size:clamp(4.2rem,7.25vw,6.35rem);letter-spacing:-.061em;margin:1rem 0 1.55rem;line-height:1.08}
-.intro p{font-size:clamp(1.12rem,1.42vw,1.26rem);color:var(--copy);line-height:1.65;max-width:31em;letter-spacing:-.015em}
-.intro p+p{margin-top:.75rem}
-.intro p a{color:var(--accent);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px;text-decoration-color:transparent}
-.intro p a:hover{text-decoration-color:currentColor}
-.contacts{gap:1.5rem;flex-wrap:wrap;margin-top:2rem;row-gap:.6rem}
-.contact{gap:.5rem;min-height:36px;font-size:.96rem}
-.contact svg{width:19px;height:19px}
-.art{position:relative;width:100%;max-width:510px;justify-self:end;align-self:center}
-canvas{display:block;aspect-ratio:1.15;width:100%;touch-action:pan-y;cursor:grab}
-canvas:active{cursor:grabbing}
-.artctl{border:1px solid var(--rule);border-radius:50%;width:40px;position:absolute;right:0;bottom:0;color:var(--quiet)}
-.artctl:hover{background:var(--soft)}
-.artctl svg{width:17px;height:17px;fill:currentColor;stroke-width:1.2}
-.artctl .pause,.artctl[aria-pressed=true] .play{display:none}
-.artctl[aria-pressed=true] .pause{display:inline}
-.band{display:grid;grid-template-columns:30% minmax(0,1fr);padding:3.4rem 0;border-top:1px solid var(--rule);gap:0}
-h2{font-size:clamp(2rem,2.9vw,2.6rem);letter-spacing:-.045em}
-h3{font-size:1.72rem;letter-spacing:-.025em;line-height:1.28}
-article p,.edu p{max-width:46em;color:var(--quiet);margin-top:.55rem;font-size:1.055rem;line-height:1.72}
-article+article{border-top:1px solid var(--rule);margin-top:1.8rem;padding-top:1.8rem}
-.entry{gap:1rem;align-items:baseline}
-time,.dates,footer{font-size:.91rem;color:var(--quiet)}
-.dates{font-variant-numeric:tabular-nums;white-space:nowrap}
-footer{padding:1.65rem 0 2.7rem;border-top:1px solid var(--rule);gap:1rem}
-footer a{text-decoration:underline;text-underline-offset:.2rem}
-[lang=zh] h2,[lang=zh] h3{letter-spacing:.02em}
-[lang=zh] h2{font-size:1.95rem}
-[lang=zh] h3{font-size:1.45rem}
-[lang=zh] p{line-height:1.9}
-@media(max-width:1050px){.wrap{width:89%}.hero{grid-template-columns:57% 43%}.contacts{gap:.75rem 1.1rem}.contact{font-size:.905rem}.artctl{bottom:-16px}.band{grid-template-columns:28% 72%}}
-@media(max-width:820px){.wrap{max-width:640px;width:88%}header{min-height:76px}.hero,.band{display:block}.hero{padding:3.2rem 0 2rem}.art{width:82%;max-width:380px;margin:1.2rem auto 0}.artctl{bottom:5%;right:-6%}h1{font-size:clamp(3rem,12.5vw,4.9rem);margin:.9rem 0 1.25rem}.intro p{font-size:1.1rem}.band{padding:2.3rem 0}h2{margin-bottom:1.8rem}h3{font-size:1.55rem}article p,.edu p{font-size:1rem}.contacts{margin-top:1.3rem}.tools{gap:.25rem}.tools:before{margin:0 .45rem 0 0}}
-@media(max-width:560px){.wrap{width:89.5%}.mark{font-size:1.8rem}nav{gap:1rem;font-size:.892rem}.tools{gap:3px}.tools:before,nav a[href="#about"]{display:none}.kicker{font-size:.795rem}.hero{padding-top:2.7rem}.contact:first-child{flex-basis:100%}.contacts{gap:0 1.5rem}.art{width:88%}.entry{flex-wrap:wrap;gap:.4rem}.dates{order:-1;width:100%}footer{font-size:.83rem}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
-@media print{.tools,.artctl,nav,footer a{display:none}.hero{padding:2rem 0}.band{padding:1.5rem 0;break-inside:avoid}.wrap{width:100%}body{background:white;color:black}}
+:root {
+  color-scheme:light;
+  --paper:#fff; --text:#30353a; --heading:#182630; --muted:#5a6772;
+  --link:#235e83; --rule:#dce2e6;
+  --title:Georgia,'Times New Roman','Songti SC','Noto Serif CJK SC',SimSun,serif;
+}
+:root.dark {
+  color-scheme:dark;
+  --paper:#171d22; --text:#dce1e5; --heading:#f6f6f4; --muted:#b6c0c9;
+  --link:#97cbee; --rule:#38434c;
+}
+* { box-sizing:border-box }
+body {
+  margin:0; background:var(--paper); color:var(--text);
+  font:1.08rem/1.72 -apple-system,BlinkMacSystemFont,'Segoe UI',Arial,'PingFang SC','Microsoft YaHei',sans-serif;
+  -webkit-font-smoothing:antialiased;
+}
+main { width:min(47rem, 88%); margin:clamp(3rem,9vh,7rem) auto 4rem }
+header,.tools,h1,.contacts,.contact,.school {display:flex;align-items:center}
+header,.school {justify-content:space-between;gap:1rem}
+h1,h2,p {margin:0}
+h1,h2 {font-family:var(--title);color:var(--heading);font-weight:400;line-height:1.23}
+h1 {font-size:clamp(2.25rem,5.6vw,3.35rem);letter-spacing:-.04em;align-items:baseline;gap:.36em;flex-wrap:wrap}
+h1 span {font-size:.57em;letter-spacing:.08em;color:var(--muted);white-space:nowrap}
+h2 {font-size:1.83rem;letter-spacing:-.022em;margin-bottom:.85rem}
+.tools {gap:.3rem;flex-shrink:0}
+button {background:transparent;border:0;font:inherit;font-size:.92rem;padding:.35rem;color:var(--muted);cursor:pointer;min-height:2.6rem;min-width:2.4rem;display:grid;place-items:center}
+button:hover {color:var(--link)}
+a {color:var(--link);text-decoration:none}
+a:hover,a:focus-visible {text-decoration:underline;text-underline-offset:.22em}
+:focus-visible {outline:2px solid var(--link);outline-offset:3px}
+svg {width:1.14em;height:1.14em;fill:none;stroke:currentColor;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.tools svg {width:1.2rem;height:1.2rem}
+.sun,.dark .moon,html[lang=en] [data-copy=zh],html[lang=zh] [data-copy=en] {display:none}
+.dark .sun {display:block}
+#about {margin-top:1.55rem}
+p {text-wrap:pretty}
+p+p {margin-top:.8rem}
+.contacts {flex-wrap:wrap;gap:.45rem 1.6rem;margin-top:1.15rem;font-size:1rem}
+.contact {gap:.44rem;min-height:2rem}
+section+section {border-top:1px solid var(--rule);margin-top:2.1rem;padding-top:1.85rem}
+.school {align-items:baseline;flex-wrap:wrap;gap:.1rem 1rem}
+.school strong {font-weight:600;color:var(--heading)}
+.dates {font-size:.95rem;font-variant-numeric:tabular-nums;white-space:nowrap}
+.details,.dates {color:var(--muted)}
+.details {font-size:1rem}
+html[lang=zh] p {line-height:1.92}
+html[lang=zh] h2 {font-size:1.58rem;letter-spacing:.04em}
+@media(max-width:600px) {
+  main {width:88%;margin:2.4rem auto 3rem}
+  body {font-size:1.035rem}
+  header {align-items:flex-start;gap:.4rem}
+  h1 {display:block;font-size:clamp(1.86rem,8.6vw,2.4rem)}
+  h1 span {display:block;margin-top:.35rem;font-size:1.36rem;letter-spacing:.12em}
+  h2 {font-size:1.6rem}
+  .tools {gap:0}
+  .contact:first-child {flex-basis:100%}
+  .contacts {gap:.15rem 1.3rem;overflow-wrap:anywhere}
+  section+section {margin-top:1.65rem;padding-top:1.45rem}
+}
+@media print {.tools {display:none}main{margin:0 auto;width:100%}}
 </style>
 </head>
 <body>
-<div class="wrap" id="about">
+<main>
 <header>
-<a class="mark" aria-label="Chengyan Lin" href="#about">CL</a>
-<nav aria-label="Navigation">
-<a href="#about"><span lang="en">About</span><span lang="zh">简介</span></a>
-<a href="#research"><span lang="en">Research</span><span lang="zh">研究</span></a>
-<a href="#education"><span lang="en">Education</span><span lang="zh">教育</span></a>
+<h1>Chengyan Lin <span lang="zh-Hans">林承彦</span></h1>
 <div class="tools">
 <button id="lang" type="button" aria-label="切换至中文">中文</button>
 <button id="theme" type="button" aria-label="Dark mode" aria-pressed="false">
@@ -95,142 +82,62 @@ footer a{text-decoration:underline;text-underline-offset:.2rem}
 <svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></svg>
 </button>
 </div>
-</nav>
 </header>
-<main>
-<section class="hero" aria-labelledby="name">
-<div class="intro">
-<div class="kicker"><span lang="en">Nanjing University</span><span lang="zh">南京大学</span></div>
-<h1 id="name">Chengyan Lin</h1>
-<div lang="en">
-<p>I’m an undergraduate at <a href="https://www.nju.edu.cn/en/">Nanjing University</a>’s Kuang Yaming Honors School.</p>
-<p>I study how language models use information. When we can read a fact from a model’s internal state, how can we tell whether it used that fact to answer a question?</p>
+<section id="about" aria-label="Chengyan Lin">
+<div data-copy="en">
+<p>I’m an undergraduate at Kuang Yaming Honors School, <a href="https://www.nju.edu.cn/en/">Nanjing University</a>.</p>
+<p>I study how language models use information. My current work looks at the gap between what we can read from a model’s hidden states and what it actually uses to answer a question.</p>
 </div>
-<div lang="zh">
+<div data-copy="zh">
 <p>我在<a href="https://www.nju.edu.cn/">南京大学</a>匡亚明学院读本科。</p>
-<p>我关心语言模型如何使用信息。如果我们能从模型的内部状态中读出一条事实，怎样才能判断它在回答问题时真的用到了这条事实？</p>
+<p>我目前在做语言模型的机制可解释性研究，想弄清楚模型在回答问题时，究竟用到了哪些能从它的内部状态中读出来的信息。</p>
 </div>
 <div class="contacts">
 <a class="contact" href="mailto:chengyanlin@smail.nju.edu.cn"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></svg>chengyanlin@smail.nju.edu.cn</a>
 <a class="contact" href="https://github.com/chengyan-lin"><svg viewBox="0 0 24 24" style="stroke:none;fill:currentColor"><path d="M12 .8A11.4 11.4 0 0 0 8.4 23c.56.1.77-.24.77-.54v-2.1c-3.2.7-3.88-1.35-3.88-1.35-.52-1.32-1.27-1.68-1.27-1.68-1.04-.72.08-.71.08-.71 1.15.08 1.75 1.19 1.75 1.19 1.02 1.76 2.69 1.25 3.35.95.1-.74.4-1.25.73-1.54-2.55-.29-5.22-1.27-5.22-5.64 0-1.25.44-2.27 1.18-3.07-.12-.29-.51-1.46.11-3.04 0 0 .96-.31 3.15 1.17a11 11 0 0 1 5.72 0c2.19-1.48 3.14-1.17 3.14-1.17.63 1.58.24 2.75.12 3.04a4.4 4.4 0 0 1 1.18 3.07c0 4.38-2.68 5.34-5.24 5.63.42.36.78 1.05.78 2.12v3.13c0 .3.21.65.79.54A11.4 11.4 0 0 0 12 .8Z"/></svg>GitHub</a>
 <a class="contact" href="https://openreview.net/profile?id=~Chengyan_Lin1"><svg viewBox="0 0 24 24"><path d="M12 6c-2.5-2-6-2.5-10-1v14c4-1.5 7.5-1 10 1 2.5-2 6-2.5 10-1V5c-4-1.5-7.5-1-10 1Zm0 0v14"/></svg>OpenReview</a>
 </div>
-</div>
-<figure class="art">
-<canvas width="920" height="800" aria-label="A trefoil knot drawn in cross sections" role="img"></canvas>
-<button class="artctl" type="button" aria-pressed="false" aria-label="Rotate the knot">
-<svg viewBox="0 0 24 24" class="play"><path d="M7 4l13 8-13 8z"/></svg>
-<svg viewBox="0 0 24 24" class="pause"><path d="M6 5h3v14H6zM15 5h3v14h-3z"/></svg>
-</button>
-</figure>
 </section>
-<section class="band" id="research">
-<h2><span lang="en">Research</span><span lang="zh">研究兴趣</span></h2>
-<div>
-<article>
-<h3><span lang="en">Mechanistic interpretability</span><span lang="zh">机制可解释性</span></h3>
-<p lang="en">I’m interested in what probes and lenses reveal about a language model’s intermediate layers. A probe might predict the final answer even when the model takes a different route to reach it.</p>
-<p lang="zh">我关注探针和透镜能揭示语言模型中间层的哪些信息。即使一个探针能准确预测答案，模型本身也可能通过另一条路径得到同样的结果。</p>
-</article>
-<article>
-<h3><span lang="en">Causal inference and identifiability</span><span lang="zh">因果推断与可识别性</span></h3>
-<p lang="en">Two explanations can predict the same behavior. I use mathematical models and counterexamples to ask which interventions could distinguish them and what assumptions the distinction requires.</p>
-<p lang="zh">两种解释可能对模型的行为给出完全相同的预测。我尝试用数学模型和反例弄清楚，哪些干预能把它们区分开来，以及判断成立需要哪些假设。</p>
-</article>
-<article>
-<h3><span lang="en">Metacognition</span><span lang="zh">元认知</span></h3>
-<p lang="en">A longer-term question for me is how people and language models judge their own uncertainty. When does confidence predict whether an answer is right, and when does it prompt a second look?</p>
-<p lang="zh">我也对人和语言模型如何判断自身的不确定性感兴趣。信心在什么时候能反映答案是否正确？又在什么时候会影响我们要不要回头检查？</p>
-</article>
+<section id="research">
+<h2><span data-copy="en">Research interests</span><span data-copy="zh">研究兴趣</span></h2>
+<div data-copy="en">
+<p>I got into mechanistic interpretability through probes. Sometimes a probe can predict a model’s answer several layers early. I use simple examples to work out how different computations could give the same prediction, then look for ways to tell them apart by intervening in the model.</p>
+<p>I’m also interested in metacognition, especially how people decide when to double-check an answer and whether language models can make similar judgments.</p>
+</div>
+<div data-copy="zh">
+<p>最早让我对这个问题产生兴趣的是探针（probe）。有时，模型还要再算好几层，探针就已经能预测它的答案了。我想从简单的例子入手，看看哪些不同的计算过程会给出相同的预测，再想办法通过干预把它们区分开来。</p>
+<p>我也对元认知感兴趣，尤其想了解人是怎样判断一道题值不值得再检查一遍的，以及语言模型能否作出类似的判断。</p>
 </div>
 </section>
-<section class="band" id="education">
-<h2><span lang="en">Education</span><span lang="zh">教育经历</span></h2>
-<div class="edu">
-<div class="entry"><h3><span lang="en">Nanjing University</span><span lang="zh">南京大学</span></h3><div class="dates"><time datetime="2026">2026</time> – <span lang="en">Present</span><span lang="zh">至今</span></div></div>
-<p lang="en">Kuang Yaming Honors School · Undergraduate<br>Nanjing, China</p>
-<p lang="zh">匡亚明学院 · 本科在读<br>中国南京</p>
+<section id="education">
+<h2><span data-copy="en">Education</span><span data-copy="zh">教育经历</span></h2>
+<div class="school">
+<strong><span data-copy="en">Nanjing University</span><span data-copy="zh">南京大学</span></strong>
+<span class="dates"><time datetime="2026">2026</time> – <span data-copy="en">Present</span><span data-copy="zh">至今</span></span>
 </div>
+<p class="details"><span data-copy="en">Kuang Yaming Honors School · Undergraduate</span><span data-copy="zh">匡亚明学院 · 本科在读</span></p>
 </section>
 </main>
-<footer><span>© Chengyan Lin</span><a href="#about"><span lang="en">Back to top</span><span lang="zh">回到顶部</span></a></footer>
-</div>
 <script>
 (() => {
-'use strict';
-const root=document.documentElement, $=s=>document.querySelector(s);
-const lang=$('#lang'),theme=$('#theme'),control=$('.artctl'),canvas=$('canvas');
-function save(key,v){try{localStorage.setItem(key,v)}catch{}}
-function read(key){try{return localStorage.getItem(key)}catch{return null}}
-let zh=read('lang')==='zh',dark=read('theme')==='dark',playing=false;
-function labels(){
-  root.lang=zh?'zh':'en';
-  root.classList.toggle('dark',dark);
-  lang.textContent=zh?'EN':'中文';
-  lang.setAttribute('aria-label',zh?'Switch to English':'切换至中文');
-  document.title=zh?'Chengyan Lin · 南京大学':'Chengyan Lin · Nanjing University';
-  theme.setAttribute('aria-label',zh?'深色模式':'Dark mode');
-  theme.setAttribute('aria-pressed',String(dark));
-  control.setAttribute('aria-label',zh?'旋转三叶结':'Rotate the knot');
-  control.setAttribute('aria-pressed',String(playing));
-  canvas.setAttribute('aria-label',zh?'用一系列截面画出的三叶结':'A trefoil knot drawn in cross sections');
-}
-lang.onclick=()=>{zh=!zh;labels();save('lang',root.lang)};
-theme.onclick=()=>{dark=!dark;labels();save('theme',dark?'dark':'light');draw()};
-labels();
-// A family of elliptical sections in the normal planes of a trefoil.
-const {sin,cos,PI,hypot}=Math, tau=2*PI, sections=[], count=360;
-for(let i=0;i<count;i++){
-  const t=i*tau/count, x=sin(t)+2*sin(2*t), y=cos(t)-2*cos(2*t), z=-1.1*sin(3*t);
-  const a=cos(t)+4*cos(2*t), b=-sin(t)+4*sin(2*t), c=-3.3*cos(3*t);
-  const h=hypot(a,b), d=hypot(h,c), nx=-b/h,ny=a/h, ux=-a*c/(h*d),uy=-b*c/(h*d),uz=h/d;
-  const ring=[],r=.74+.10*cos(3*t+.65);
-  for(let j=0;j<64;j++){
-    const v=tau*j/64, f=r*cos(v), g=r*sin(v);
-    ring.push([x+nx*f+ux*g,y+ny*f+uy*g,z+uz*g]);
+  const root = document.documentElement;
+  const lang = document.querySelector('#lang');
+  const theme = document.querySelector('#theme');
+  function read(key) { try { return localStorage.getItem(key) } catch { return null } }
+  function save(key,value) { try { localStorage.setItem(key,value) } catch {} }
+  let zh = read('lang') === 'zh', dark = read('theme') === 'dark';
+  function render() {
+    root.lang = zh ? 'zh' : 'en';
+    root.classList.toggle('dark',dark);
+    lang.textContent = zh ? 'EN' : '中文';
+    lang.setAttribute('aria-label', zh ? 'Switch to English' : '切换至中文');
+    theme.setAttribute('aria-label', zh ? '深色模式' : 'Dark mode');
+    theme.setAttribute('aria-pressed',String(dark));
+    document.title = 'Chengyan Lin 林承彦 | ' + (zh ? '南京大学' : 'Nanjing University');
   }
-  sections.push({x,y,z,ring});
-}
-let angle=-.36, tilt=.27,roll=-.32, timer,stamp=0,drag=null;
-const ctx=canvas.getContext('2d');
-function draw(){
-  const w=canvas.width,h=canvas.height,ca=cos(angle),sa=sin(angle),ct=cos(tilt),st=sin(tilt),cr=cos(roll),sr=sin(roll);
-  const paths=[];let xmin=10,xmax=-10,ymin=10,ymax=-10;
-  for(const section of sections){
-    const path=new Path2D();
-    const depth=(section.z*ca-section.x*sa)*ct+section.y*st;
-    for(let j=0;j<section.ring.length;j++){
-      const [x,y,z]=section.ring[j],x1=x*ca+z*sa,y1=y*ct-(z*ca-x*sa)*st;
-      const X=x1*cr-y1*sr,Y=x1*sr+y1*cr;
-      xmin=Math.min(xmin,X);xmax=Math.max(xmax,X);ymin=Math.min(ymin,Y);ymax=Math.max(ymax,Y);
-      if(j===0)path.moveTo(X,Y);else path.lineTo(X,Y);
-    }
-    path.closePath();paths.push({path,depth});
-  }
-  const scale=Math.min(w*.965/(xmax-xmin),h*.965/(ymax-ymin));
-  ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,w,h);
-  ctx.setTransform(scale,0,0,scale,w/2-scale*(xmax+xmin)/2,h/2-scale*(ymax+ymin)/2);
-  ctx.strokeStyle=getComputedStyle(root).getPropertyValue('--art').trim();
-  ctx.fillStyle=getComputedStyle(root).getPropertyValue('--bg').trim();
-  ctx.lineWidth=1.8/scale;paths.sort((a,b)=>a.depth-b.depth);
-  for(const item of paths){
-    ctx.globalAlpha=.065;ctx.fill(item.path);
-    ctx.globalAlpha=.77+.05*item.depth;ctx.stroke(item.path);
-  }
-  ctx.globalAlpha=1;
-}
-function animate(now){
-  if(!playing)return;
-  if(now-stamp>=40){angle+=Math.min(now-stamp,65)*.00037;stamp=now;draw()}
-  timer=requestAnimationFrame(animate);
-}
-function play(v){playing=v;labels();cancelAnimationFrame(timer);if(v){stamp=performance.now();timer=requestAnimationFrame(animate)}}
-control.onclick=()=>play(!playing);
-canvas.onpointerdown=e=>{if(e.button!==0)return;play(false);drag=[e.clientX,e.clientY,angle,tilt];canvas.setPointerCapture(e.pointerId)};
-canvas.onpointermove=e=>{if(!drag)return;angle=drag[2]+(e.clientX-drag[0])*.009;tilt=drag[3]-(e.clientY-drag[1])*.009;draw()};
-canvas.onlostpointercapture=()=>{drag=null};
-document.addEventListener('visibilitychange',()=>{if(document.hidden)play(false)});
-draw();
+  lang.onclick = () => { zh = !zh; render(); save('lang',root.lang) };
+  theme.onclick = () => { dark = !dark; render(); save('theme',dark ? 'dark' : 'light') };
+  render();
 })();
 </script>
 </body>
